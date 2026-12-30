@@ -3967,7 +3967,7 @@ console.log(config.language);
 
 #### Answer: D
 
-The `language` method is a `setter`. Setters don't hold an actual value, their purpose is to _modify_ properties. When calling a `setter` method, `undefined` gets returned.
+`config.language` has a setter but no getter, so reading it returns `undefined`. An assignment like `config.language = "JavaScript"` would call the setter and add a language to the array. Here, `console.log` just reads the property, so `config.languages` stays empty.
 
 </p>
 </details>
